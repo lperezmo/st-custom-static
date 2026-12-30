@@ -24,4 +24,7 @@ dependencies = [
     "pillow>=13.0.0",
     "certifi>=2026.10.19",
     "urllib3>=2.8.0",
+    # Pin transitive PyArrow above the bundled Brotli decoder flaw
+    # CVE-2026-111497 (GHSA-9v8h-qqgm-4m35).
+    "pyarrow>=26.0.1",
 ]
